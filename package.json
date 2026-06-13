@@ -1,0 +1,28 @@
+{
+    "name": "spcx",
+    "private": true,
+    "version": "1.0.0",
+    "type": "module",
+    "description": "Cinematic real-time dashboard for the SpaceX (xyz:SPCX) pre-IPO perp on Hyperliquid, powered by the GoldRush Hyperliquid API.",
+    "scripts": {
+        "dev": "vite --port 5175",
+        "build": "vite build",
+        "preview": "vite preview"
+    },
+    "devDependencies": {
+        "@types/node": "^25.5.0",
+        "@types/react": "^19.0.0",
+        "@types/react-dom": "^19.0.0",
+        "@vitejs/plugin-react": "^4.5.0",
+        "typescript": "^5.8.3",
+        "vite": "^7.2.4"
+    },
+    "dependencies": {
+        "framer-motion": "^11.18.2",
+        "graphql-ws": "^6.0.8",
+        "lightweight-charts": "4.1.1",
+        "lucide-react": "^0.563.0",
+        "react": "^19.0.0",
+        "react-dom": "^19.0.0"
+    }
+}
